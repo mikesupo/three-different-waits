@@ -1,0 +1,14 @@
+Three Different Waits from One Starting List    |    Version 1.0
+Copyright 2026 Michael S. Moniz
+Solo Artificial Intelligence Laboratory (S.A.I.L.)
+https://orcid.org/0009-0002-7869-5183
+
+The paper (PDF and Manuscript.txt) is licensed under CC BY-NC-SA 4.0.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+The verification software and accompanying verification materials are
+licensed under the Apache License, Version 2.0. See LICENSE.
+
+ChatGPT (Astra) assisted with proofs, constructions, drafting and code.
+Claude contributed examples, checks and three modules, Bridge.lean,
+Accounts.lean and Rows.lean. The paper records the scope of assistance.
